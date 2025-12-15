@@ -1,0 +1,42 @@
+{
+  "name": "ollama-rag-agent-js",
+  "version": "1.0.0",
+  "description": "A Node.js starter kit for building local RAG (Retrieval-Augmented Generation) applications and AI agents with Ollama.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tariqnawaz/ollama-rag-agent-js.git"
+  },
+  "keywords": [
+    "rag",
+    "llm",
+    "ollama",
+    "agent",
+    "ai",
+    "javascript",
+    "nodejs",
+    "lancedb"
+  ],
+  "author": "Tariq Shaikh",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@lancedb/lancedb": "latest",
+    "axios": "^1.6.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1",
+    "pdf-parse": "^1.1.1",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
